@@ -3,5 +3,13 @@
 subitems:
 - title: Home
   url: /index
+- title: Tools
+  subitems:
+  - title: RMP
+    url: /rmp
+  - title: Guix
+    url: /guix
+  - title: RO-Crate
+    url: /ro-crate
 - title: About
   url: /about
