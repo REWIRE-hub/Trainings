@@ -1,0 +1,85 @@
+title: REWIRE Trainings
+# This appears in the html browser tab for the site title (seen mostly by search engines, not users)
+
+topnav_title: REWIRE Trainings
+# Optional: this appears on the top navigation bar next to the main_logo.svg icon
+
+description: "Open training materials of the REWIRE project on computational reproducibility"
+# Metadata description of the website
+
+remote_theme: ELIXIR-Belgium/elixir-toolkit-theme@7.0.0
+
+exclude:
+  - .gitignore
+  - README.md
+  - vendor
+  - Gemfile*
+  - LICENSE
+
+sass:
+    style: compressed
+    sourcemap: never
+
+defaults:
+# Define here page metadata attributes for all pages at once or on specific directories. More information: https://jekyllrb.com/docs/configuration/front-matter-defaults/
+  -
+    scope:
+      path: ""
+      type: "pages"
+    values:
+      permalink: /:basename
+      layout: "page"
+      sidebar: main
+
+plugins:
+  - elixir-toolkit-theme-plugins
+  - jekyll-redirect-from
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-github-metadata
+  - jemoji
+  - webrick
+
+theme_variables:
+  # git_host: GitHub
+  # back_to_top: true
+  # dev-info-banner: false
+  # privacy_statement_url: /privacy
+  # github_buttons:
+    # position: top
+    # edit_me: true
+    # open_issue: true
+    # history: true
+  # datatables:
+    # searchbuilder: false
+    # pagelength: 10
+  # headings:
+    # related-pages: Related pages
+    # more-information-tiles: More information
+    # resource-table-all: Tools and resources on this page
+    # resource-table-all-collapse: false
+  # page_metadata:
+    # contributors_sort: true
+    # coordinators_sort: true
+    # editors_sort: true
+    # supported_by_sort: true
+  # toc:
+    # min_headings: 1
+    # headings: 'h2'
+  # topnav:
+    # brand_logo: assets/img/main_logo.svg
+    # search: true
+    # github: true
+    # twitter: false
+    # bluesky: false
+    # linkedin: false
+    # fosstodon: false
+  # theme_color: 0d6efd
+  # fonts:
+    # - url to a font
+  # breadcrumb: false
+
+github:
+  repository_url: https://github.com/REWIRE-hub/Trainings
+  source:
+    branch: main

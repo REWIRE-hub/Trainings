@@ -1,0 +1,6 @@
+# List of news items, shown with {% include news.html %}
+# - name: News title
+#   date: 2027-01-01
+#   linked_pr: 1
+#   description: Short description, Markdown allowed.
+[]
