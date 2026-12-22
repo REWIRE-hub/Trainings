@@ -1,0 +1,14 @@
+// Find out which theme variables you can use to fine tune the styling of your website here: https://github.com/ELIXIR-Belgium/elixir-toolkit-theme/blob/main/_sass/_variables.scss
+
+$font-family-theme: $font-family-sans-serif;
+
+// Wordmark at about 160px wide (brand guide: 150-180px in the website header)
+$topnav-brand-height: 28px;
+
+// Footer in REWIRE dark blue, as on rewire-hub.eu
+$footer-bg: #00397A;
+$footer-color: $white;
+$footer-link-color: $white;
+$footer-link-color-hover: $white;
+$footer-copyright-bg: $primary;
+$footer-ett: $primary; // ETT credit logo circle; its letters are white

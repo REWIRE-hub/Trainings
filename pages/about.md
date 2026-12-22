@@ -1,6 +1,6 @@
 ---
-title: About these trainings
-description: How the REWIRE training materials are written, published and used in courses.
+title: About these Learning Materials
+description: How the REWIRE learning materials are written, published and used in courses.
 type: About
 page_id: about
 ---

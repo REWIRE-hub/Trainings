@@ -1,10 +1,10 @@
-title: REWIRE Trainings
+title: REWIRE Learning
 # This appears in the html browser tab for the site title (seen mostly by search engines, not users)
 
-topnav_title: REWIRE Trainings
+topnav_title: Learning
 # Optional: this appears on the top navigation bar next to the main_logo.svg icon
 
-description: "Open training materials of the REWIRE project on computational reproducibility"
+description: "Open learning materials of the REWIRE project on computational reproducibility"
 # Metadata description of the website
 
 remote_theme: ELIXIR-Belgium/elixir-toolkit-theme@7.0.0
@@ -74,7 +74,7 @@ theme_variables:
     # bluesky: false
     # linkedin: false
     # fosstodon: false
-  # theme_color: 0d6efd
+  theme_color: 004EA3
   # fonts:
     # - url to a font
   # breadcrumb: false

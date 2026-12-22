@@ -1,8 +1,8 @@
 [![theme badge](https://img.shields.io/badge/ELIXIR%20toolkit%20theme-jekyll-blue?color=0d6efd)](https://github.com/ELIXIR-Belgium/elixir-toolkit-theme)
 
-# REWIRE Trainings
+# REWIRE Learning
 
-Open training materials of the REWIRE project, published as a website with the [ELIXIR Toolkit Theme](https://elixir-belgium.github.io/elixir-toolkit-theme) (ETT). The setup follows [REWIRE Blueprints](https://github.com/REWIRE-hub/Blueprints).
+Open learning materials of the REWIRE project, published as a website with the [ELIXIR Toolkit Theme](https://elixir-belgium.github.io/elixir-toolkit-theme) (ETT). The setup follows [REWIRE Blueprints](https://github.com/REWIRE-hub/Blueprints).
 
 ## Structure
 

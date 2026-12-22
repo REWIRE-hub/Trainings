@@ -1,11 +1,37 @@
-/*-----Theme colors-----*/
-$primary:       #0d6efd;
-$secondary:     #6c757d;
-$light:         #f8f9fa;
-$dark:          #212529;
+/*-----Theme colors (REWIRE Brand Guidelines v1.0)-----*/
+$primary:       #004EA3; // REWIRE Blue
+$secondary:     #4A5060; // Secondary text
+$light:         #F4F6FB; // Tint, for panels
+$dark:          #16181D; // Ink
+
+/*-----Status colors, mapped onto the brand accents-----*/
+$info:          #6983EC; // Periwinkle
+$success:       #004EA3; // REWIRE Blue
+$warning:       #9A58E2; // Violet
+$danger:        #F30CCD; // Fuchsia
+
+/*-----Grays, mapped onto the brand neutrals-----*/
+$gray-100:      #F4F6FB; // Tint
+$gray-200:      #E4E9F1; // Rule
+$gray-300:      #E4E9F1; // Rule
+$gray-400:      #8A93A3; // Notes
+$gray-500:      #8A93A3; // Notes
+$gray-600:      #7C8496; // Label
+$gray-700:      #4A5060; // Secondary
+$gray-800:      #2A2E37; // Body
+$gray-900:      #16181D; // Ink
 
 /*-----Custom values for Bootstrap variables-----*/
 $link-decoration: none;
 $navbar-light-hover-color: $primary;
+
+$body-color:      #2A2E37;
+$headings-color:  #16181D;
+$border-color:    #E4E9F1; // Rule
+$border-radius:   .5rem;   // 8px corner radius on cards and panels
+$box-shadow:      none;    // No drop shadows
+$code-color:      #16181D; // Ink
+
+$font-family-sans-serif: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 
 // Find out which bootstrap variables you can use to fine tune the styling of your website here: https://github.com/ELIXIR-Belgium/elixir-toolkit-theme/blob/main/_sass/bootstrap/_variables.scss

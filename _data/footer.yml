@@ -2,19 +2,25 @@ copyright: REWIRE · content licensed under CC BY 4.0
 extra_line: 
 columns:
   - type: image
-    image_width: 88px
-    width: 2
-    src: 'assets/img/main_logo.svg'
-    alt: REWIRE logo
-  - type: links
+    image_width: 200px
     width: 3
+    src: 'assets/img/eu-funded-white.png'
+    alt: Funded by the European Union
+  - type: text
+    width: 5
+    content: |
+      Funded by the European Union under grant agreement No 101287431. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Executive Agency (REA). Neither the European Union nor the granting authority can be held responsible for them.
+  - type: links
+    width: 2
     children: 
       - url_text: Home
         url: /
       - url_text: About
         url: /about
   - type: links
-    width: 3
+    width: 2
     children: 
+      - url_text: REWIRE project
+        external_url: https://www.rewire-hub.eu
       - url_text: Source on GitHub
         external_url: https://github.com/REWIRE-hub/Trainings
